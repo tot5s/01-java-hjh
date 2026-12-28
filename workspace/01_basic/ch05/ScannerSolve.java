@@ -25,7 +25,7 @@ public class ScannerSolve {
         int english = scanner.nextInt();
 
         int total = korean + english;
-        double avg = total / 2;
+        double avg = (double) total / 2;
 
         System.out.printf("%s님의 총점: %d, 평균: %.1f", name, total, avg );
 
