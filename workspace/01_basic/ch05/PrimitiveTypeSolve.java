@@ -22,7 +22,7 @@ public class PrimitiveTypeSolve {
         // [문제 2-2] 원주율 상수 PI(3.14)를 이용해 반지름 5인 원의 넓이를 구하여 출력하세요.
         final double PI = 3.14;
         int radius = 5;
-        double area = PI * 5 * 5; // 이 부분을 수정하세요.
+        double area = PI * radius * radius; // 이 부분을 수정하세요.
         System.out.println("원의 넓이: " + area); // 78.5
     }
 }
